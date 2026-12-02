@@ -31,13 +31,19 @@ function RootNavigator() {
       <Stack.Screen name="index" />
       <Stack.Screen name="(auth)" />
       <Stack.Screen name="(tabs)" />
-      <Stack.Screen name="profil/[id]" options={{ animation: 'slide_from_right' }} />
+      <Stack.Screen name="profil/[username]" options={{ animation: 'slide_from_right' }} />
       <Stack.Screen name="publication/[id]" options={{ animation: 'slide_from_right' }} />
       <Stack.Screen name="messages/[id]" options={{ animation: 'slide_from_right' }} />
-      <Stack.Screen name="garage" options={{ animation: 'slide_from_right' }} />
+      <Stack.Screen name="garage/index" options={{ animation: 'slide_from_right' }} />
+      <Stack.Screen name="garage/ajouter" options={{ animation: 'slide_from_right' }} />
       <Stack.Screen name="vehicule/[id]" options={{ animation: 'slide_from_right' }} />
+      <Stack.Screen name="groupes/creer" options={{ animation: 'slide_from_right' }} />
       <Stack.Screen name="groupes/[id]" options={{ animation: 'slide_from_right' }} />
+      <Stack.Screen name="sorties/creer" options={{ animation: 'slide_from_right' }} />
       <Stack.Screen name="sorties/[id]" options={{ animation: 'slide_from_right' }} />
+      <Stack.Screen name="notifications" options={{ animation: 'slide_from_right' }} />
+      <Stack.Screen name="parametres" options={{ animation: 'slide_from_right' }} />
+      <Stack.Screen name="nouveau-mot-de-passe" options={{ animation: 'slide_from_right' }} />
       <Stack.Screen name="admin" options={{ animation: 'slide_from_right' }} />
     </Stack>
   );
