@@ -20,11 +20,13 @@ export type FeedOptions = {
   authorId?: string;
   groupId?: string;
   rideId?: string;
+  /** Ne garder que les publications des membres suivis (+ soi-même). */
+  followingOf?: string;
   includeHidden?: boolean;
 };
 
 export async function listFeed(viewerId: string, options: FeedOptions = {}): Promise<Post[]> {
-  const { limit = 25, authorId, groupId, rideId } = options;
+  const { limit = 25, authorId, groupId, rideId, followingOf } = options;
 
   let request = supabase
     .from('posts')
@@ -32,6 +34,16 @@ export async function listFeed(viewerId: string, options: FeedOptions = {}): Pro
     .order('created_at', { ascending: false })
     .limit(limit);
 
+  if (followingOf) {
+    const { data: followingRows, error: followError } = await supabase
+      .from('follows')
+      .select('following_id')
+      .eq('follower_id', followingOf);
+    if (followError) throw new Error(friendlyError(followError));
+    const ids = ((followingRows ?? []) as { following_id: string }[]).map((row) => row.following_id);
+    if (ids.length === 0) return [];
+    request = request.in('author_id', [...ids, followingOf]);
+  }
   if (authorId) request = request.eq('author_id', authorId);
   if (groupId) request = request.eq('group_id', groupId);
   if (rideId) request = request.eq('ride_id', rideId);

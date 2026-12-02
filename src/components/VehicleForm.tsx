@@ -3,9 +3,9 @@ import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import { Image } from 'expo-image';
 import * as ImagePicker from 'expo-image-picker';
 import { Ionicons } from '@expo/vector-icons';
-import { Button, Chip, Input, SectionHeader } from '../ui';
-import type { Vehicle, VehicleType } from '../../lib/types';
-import { colors, fonts, radius, spacing } from '../../lib/theme';
+import { Button, Chip, Input, SectionHeader } from './ui';
+import type { Vehicle, VehicleType } from '../lib/types';
+import { colors, fonts, radius, spacing } from '../lib/theme';
 
 export type VehicleFormValues = {
   type: VehicleType;

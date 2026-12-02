@@ -110,7 +110,7 @@ export default function CarteScreen() {
               ? Math.round(position.coords.speed * 3.6)
               : null,
           accuracyM: position.coords.accuracy,
-          minutes: duration ?? undefined,
+          expiresInMinutes: duration ?? undefined,
         }).catch(() => undefined);
       },
     );

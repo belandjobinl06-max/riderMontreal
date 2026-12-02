@@ -185,7 +185,7 @@ export default function AccueilScreen() {
           />
         )}
         ListEmptyComponent={
-          loading ? null : error ? (
+          loading ? undefined : error ? (
             <ErrorView message={error} onRetry={() => void load('initial')} />
           ) : (
             <EmptyState

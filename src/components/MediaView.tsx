@@ -54,7 +54,6 @@ function VideoSurface({ uri }: { uri: string }) {
       style={StyleSheet.absoluteFill}
       nativeControls
       contentFit="cover"
-      allowsFullscreen
     />
   );
 }

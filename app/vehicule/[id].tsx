@@ -67,7 +67,7 @@ export default function VehiculeScreen() {
     if (!vehicle) return;
     setSaving(true);
     try {
-      await updateVehicle(vehicle.id, {
+      await updateVehicle(vehicle.id, userId, {
         type: values.type,
         brand: values.brand.trim(),
         model: values.model.trim(),

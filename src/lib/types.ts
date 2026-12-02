@@ -133,6 +133,13 @@ export type Ride = {
   is_participant?: boolean;
 };
 
+export type RideParticipant = {
+  ride_id: string;
+  user_id: string;
+  joined_at: string;
+  profile?: ProfileLite | null;
+};
+
 export type Vehicle = {
   id: string;
   owner_id: string;

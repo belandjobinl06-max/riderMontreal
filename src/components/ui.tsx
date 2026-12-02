@@ -270,7 +270,7 @@ type InputProps = TextInputProps & {
   hint?: string;
 };
 
-export const Input = forwardRef<TextInput, InputProps>(function Input(
+export const Input = forwardRef<any, InputProps>(function Input(
   { label, error, icon, hint, style, ...props },
   ref,
 ) {
@@ -567,6 +567,12 @@ export const styles = StyleSheet.create({
     marginBottom: spacing.md,
   },
   sectionBar: { width: 3, height: 16, borderRadius: 2, backgroundColor: colors.red },
+  sectionSubtitle: {
+    fontFamily: fonts.body,
+    fontSize: 11.5,
+    color: colors.textMuted,
+    marginTop: 2,
+  },
   sectionTitle: {
     flex: 1,
     fontFamily: fonts.display,

@@ -108,8 +108,9 @@ export function PostCard({
     setBusy(true);
     try {
       await reportContent({
-        target_type: 'publication',
-        target_id: post.id,
+        reporterId: currentUserId,
+        targetType: 'publication',
+        targetId: post.id,
         reason,
         details: '',
       });

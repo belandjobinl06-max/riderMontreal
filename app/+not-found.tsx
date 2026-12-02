@@ -1,7 +1,8 @@
 import { StyleSheet, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
-import { Button, Logo, Screen } from '../src/components/ui';
+import { Button, Screen } from '../src/components/ui';
+import { Logo } from '../src/components/Logo';
 import { colors, fonts, spacing } from '../src/lib/theme';
 
 export default function NotFoundScreen() {

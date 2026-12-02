@@ -58,6 +58,8 @@ export const fonts = {
   /** Titres : condensé, sportif */
   display: Platform.select({ ios: 'AvenirNextCondensed-Bold', android: 'sans-serif-condensed', default: 'system-ui' }),
   body: Platform.select({ ios: 'AvenirNext-Regular', android: 'sans-serif', default: 'system-ui' }),
+  bodyMedium: Platform.select({ ios: 'AvenirNext-Medium', android: 'sans-serif-medium', default: 'system-ui' }),
+  bodyBold: Platform.select({ ios: 'AvenirNext-DemiBold', android: 'sans-serif-medium', default: 'system-ui' }),
   mono: Platform.select({ ios: 'Menlo', android: 'monospace', default: 'monospace' }),
 } as const;
 

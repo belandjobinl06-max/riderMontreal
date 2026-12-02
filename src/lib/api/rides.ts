@@ -174,3 +174,5 @@ export async function listRideParticipants(rideId: string): Promise<RideParticip
   if (error) throw new Error(friendlyError(error));
   return (data ?? []) as unknown as RideParticipant[];
 }
+
+export type { RideParticipant } from '../types';

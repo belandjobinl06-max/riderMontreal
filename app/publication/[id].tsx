@@ -11,9 +11,9 @@ import {
   Input,
   LoadingView,
   Screen,
-} from '../../../src/components/ui';
-import { MediaView } from '../../../src/components/MediaView';
-import { useAuth } from '../../../src/lib/auth';
+} from '../../src/components/ui';
+import { MediaView } from '../../src/components/MediaView';
+import { useAuth } from '../../src/lib/auth';
 import {
   addComment,
   deleteComment,
@@ -22,11 +22,11 @@ import {
   listComments,
   reportContent,
   toggleLike,
-} from '../../../src/lib/api/posts';
-import { friendlyError } from '../../../src/lib/errors';
-import { displayName, formatTimeAgo } from '../../../src/lib/format';
-import { colors, fonts, radius, spacing } from '../../../src/lib/theme';
-import type { Comment, Post } from '../../../src/lib/types';
+} from '../../src/lib/api/posts';
+import { friendlyError } from '../../src/lib/errors';
+import { displayName, formatTimeAgo } from '../../src/lib/format';
+import { colors, fonts, radius, spacing } from '../../src/lib/theme';
+import type { Comment, Post } from '../../src/lib/types';
 
 export default function PublicationScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();

@@ -26,7 +26,15 @@ const DICTIONARY: Record<string, string> = {
 
 type AnyError = { message?: string; code?: string; details?: string; hint?: string } | null | undefined;
 
-export function friendlyError(error: AnyError): string {
+function normalizeError(input: unknown): AnyError {
+  if (!input) return null;
+  if (typeof input === 'string') return { message: input };
+  if (typeof input === 'object') return input as AnyError;
+  return { message: String(input) };
+}
+
+export function friendlyError(input: unknown): string {
+  const error = normalizeError(input);
   if (!error) return 'Une erreur inattendue est survenue.';
   const raw = `${error.message ?? ''}`;
   const code = error.code ?? '';
