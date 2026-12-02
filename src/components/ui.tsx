@@ -88,11 +88,13 @@ export function Muted({ children, style }: { children: ReactNode; style?: StyleP
 
 export function SectionHeader({
   title,
+  subtitle,
   actionLabel,
   onAction,
   style,
 }: {
   title: string;
+  subtitle?: string;
   actionLabel?: string;
   onAction?: () => void;
   style?: StyleProp<ViewStyle>;
@@ -100,7 +102,10 @@ export function SectionHeader({
   return (
     <View style={[styles.sectionHeader, style]}>
       <View style={styles.sectionBar} />
-      <Text style={styles.sectionTitle}>{title}</Text>
+      <View style={{ flex: 1 }}>
+        <Text style={styles.sectionTitle}>{title}</Text>
+        {subtitle ? <Text style={styles.sectionSubtitle}>{subtitle}</Text> : null}
+      </View>
       {actionLabel && onAction ? (
         <Pressable onPress={onAction} hitSlop={8}>
           <Text style={styles.sectionAction}>{actionLabel}</Text>
