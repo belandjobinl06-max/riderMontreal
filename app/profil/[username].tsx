@@ -211,7 +211,13 @@ export default function ProfilPublicScreen() {
       ) : (
         <View style={{ gap: spacing.sm }}>
           {posts.map((post) => (
-            <PostCard key={post.id} post={post} viewerId={userId} onChange={() => void load()} />
+            <PostCard
+              key={post.id}
+              post={post}
+              currentUserId={userId}
+              onChanged={() => void load()}
+              onDeleted={() => void load()}
+            />
           ))}
         </View>
       )}
