@@ -2,9 +2,9 @@ import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
-import { Button, Input, Muted, Screen, Title } from '../../src/components/ui';
-import { useAuth } from '../../src/lib/auth';
-import { colors, fonts, spacing } from '../../src/lib/theme';
+import { Button, Input, Muted, Screen, Title } from '../src/components/ui';
+import { useAuth } from '../src/lib/auth';
+import { colors, fonts, spacing } from '../src/lib/theme';
 
 export default function NouveauMotDePasseScreen() {
   const { updatePassword, session } = useAuth();

@@ -15,8 +15,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Image } from 'expo-image';
 import * as ImagePicker from 'expo-image-picker';
 import { Ionicons } from '@expo/vector-icons';
-import { Avatar, EmptyState, LoadingView } from '../../../src/components/ui';
-import { useAuth } from '../../../src/lib/auth';
+import { Avatar, EmptyState, LoadingView } from '../../src/components/ui';
+import { useAuth } from '../../src/lib/auth';
 import {
   listConversations,
   listMessages,
@@ -25,11 +25,11 @@ import {
   otherMember,
   sendMessage,
   subscribeToConversation,
-} from '../../../src/lib/api/messages';
-import { friendlyError } from '../../../src/lib/errors';
-import { displayName, formatTimeAgo } from '../../../src/lib/format';
-import { colors, fonts, radius, spacing } from '../../../src/lib/theme';
-import type { Conversation, Message, ProfileLite } from '../../../src/lib/types';
+} from '../../src/lib/api/messages';
+import { friendlyError } from '../../src/lib/errors';
+import { displayName, formatTimeAgo } from '../../src/lib/format';
+import { colors, fonts, radius, spacing } from '../../src/lib/theme';
+import type { Conversation, Message, ProfileLite } from '../../src/lib/types';
 
 export default function ConversationScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();

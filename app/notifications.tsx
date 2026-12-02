@@ -12,8 +12,8 @@ import {
   LoadingView,
   Screen,
   SectionHeader,
-} from '../../src/components/ui';
-import { useAuth } from '../../src/lib/auth';
+} from '../src/components/ui';
+import { useAuth } from '../src/lib/auth';
 import {
   countUnreadNotifications,
   deleteNotification,
@@ -21,11 +21,11 @@ import {
   markAllNotificationsRead,
   markNotificationRead,
   subscribeToNotifications,
-} from '../../src/lib/api/notifications';
-import { friendlyError } from '../../src/lib/errors';
-import { displayName, formatTimeAgo } from '../../src/lib/format';
-import { colors, fonts, spacing } from '../../src/lib/theme';
-import type { NotificationRow } from '../../src/lib/types';
+} from '../src/lib/api/notifications';
+import { friendlyError } from '../src/lib/errors';
+import { displayName, formatTimeAgo } from '../src/lib/format';
+import { colors, fonts, spacing } from '../src/lib/theme';
+import type { NotificationRow } from '../src/lib/types';
 
 const ICONS: Record<string, keyof typeof Ionicons.glyphMap> = {
   message: 'chatbubble-ellipses',

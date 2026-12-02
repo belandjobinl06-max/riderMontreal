@@ -13,9 +13,9 @@ import {
   LoadingView,
   Screen,
   SectionHeader,
-} from '../../../src/components/ui';
-import { PostCard } from '../../../src/components/PostCard';
-import { useAuth } from '../../../src/lib/auth';
+} from '../../src/components/ui';
+import { PostCard } from '../../src/components/PostCard';
+import { useAuth } from '../../src/lib/auth';
 import {
   follow,
   getProfileById,
@@ -24,14 +24,14 @@ import {
   listSuggestedProfiles,
   searchProfiles,
   unfollow,
-} from '../../../src/lib/api/profiles';
-import { listFeed } from '../../../src/lib/api/posts';
-import { listVehiclesByOwner } from '../../../src/lib/api/vehicles';
-import { getOrCreateConversation } from '../../../src/lib/api/messages';
-import { friendlyError } from '../../../src/lib/errors';
-import { displayName, formatDate } from '../../../src/lib/format';
-import { colors, fonts, radius, spacing } from '../../../src/lib/theme';
-import type { Post, Profile, Vehicle } from '../../../src/lib/types';
+} from '../../src/lib/api/profiles';
+import { listFeed } from '../../src/lib/api/posts';
+import { listVehiclesByOwner } from '../../src/lib/api/vehicles';
+import { getOrCreateConversation } from '../../src/lib/api/messages';
+import { friendlyError } from '../../src/lib/errors';
+import { displayName, formatDate } from '../../src/lib/format';
+import { colors, fonts, radius, spacing } from '../../src/lib/theme';
+import type { Post, Profile, Vehicle } from '../../src/lib/types';
 
 export default function ProfilPublicScreen() {
   const { username } = useLocalSearchParams<{ username: string }>();
