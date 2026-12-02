@@ -228,3 +228,5 @@ export function subscribeToGroup(groupId: string, onChange: () => void) {
 export function memberProfiles(members: GroupMember[]): ProfileLite[] {
   return members.map((member) => member.profile).filter((p): p is ProfileLite => Boolean(p));
 }
+
+export type { GroupMember } from '../types';

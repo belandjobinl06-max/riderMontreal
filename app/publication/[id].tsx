@@ -98,8 +98,9 @@ export default function PublicationScreen() {
                 await deletePost(post.id);
               } else {
                 await reportContent({
-                  target_type: 'publication',
-                  target_id: post.id,
+                  reporterId: userId,
+                  targetType: 'publication',
+                  targetId: post.id,
                   reason: 'Signalement modérateur',
                   details: 'Suppression demandée depuis la fiche de la publication',
                 });

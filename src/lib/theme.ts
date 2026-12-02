@@ -31,6 +31,7 @@ export const colors = {
 
 export const gradients = {
   screen: ['#08080A', '#0B0910', '#08080A'] as const,
+  hero: ['#1C0609', '#10070B', '#08080A'] as const,
   card: ['#16161C', '#101015'] as const,
   red: ['#FF3B43', '#C4121A'] as const,
   redSubtle: ['rgba(255,30,39,0.20)', 'rgba(255,30,39,0.02)'] as const,
