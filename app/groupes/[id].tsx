@@ -25,6 +25,7 @@ import {
   ErrorView,
   Input,
   LoadingView,
+  Screen,
   SectionHeader,
   Sheet,
 } from '../../src/components/ui';
@@ -395,7 +396,7 @@ export default function GroupeScreen() {
                 })
               )}
             </View>
-          ) : null
+          ) : undefined
         }
       />
 
