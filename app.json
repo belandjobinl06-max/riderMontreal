@@ -26,7 +26,13 @@
         "backgroundColor": "#08080A",
         "foregroundImage": "./assets/images/android-icon-foreground.png"
       },
-      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION", "CAMERA", "READ_MEDIA_IMAGES", "READ_MEDIA_VIDEO"],
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO"
+      ],
       "predictiveBackGestureEnabled": false
     },
     "web": {
@@ -56,7 +62,8 @@
         {
           "locationWhenInUsePermission": "RIDER MONTRÉAL partage ta position seulement quand tu l'actives."
         }
-      ]
+      ],
+      "expo-video"
     ],
     "experiments": {
       "typedRoutes": false
