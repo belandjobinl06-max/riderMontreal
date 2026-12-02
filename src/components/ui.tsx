@@ -302,7 +302,7 @@ export const TextArea = forwardRef<TextInput, InputProps>(function TextArea(
       {label ? <Text style={styles.inputLabel}>{label}</Text> : null}
       <View style={[styles.inputShell, styles.textAreaShell, Boolean(error) && styles.inputShellError]}>
         <TextInput
-          ref={ref}
+          ref={ref as any}
           multiline
           textAlignVertical="top"
           placeholderTextColor={colors.textFaint}
