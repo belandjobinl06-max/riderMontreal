@@ -250,7 +250,8 @@ export default function AdminScreen() {
           <Stat label="Membres" value={stats.members ?? 0} icon="people" />
           <Stat label="Publications" value={stats.posts ?? 0} icon="images" />
           <Stat label="Groupes" value={stats.groups ?? 0} icon="chatbubbles" />
-          <Stat label="Signalements" value={stats.open_reports ?? 0} icon="warning" />
+          <Stat label="En direct" value={stats.liveRiders ?? 0} icon="navigate" />
+          <Stat label="Signalements" value={stats.openReports ?? 0} icon="warning" />
         </View>
       ) : null}
 
@@ -279,7 +280,7 @@ export default function AdminScreen() {
                   </View>
                   <View style={{ gap: 4, alignItems: 'flex-end' }}>
                     <Badge label={member.role} tone={member.role === 'admin' ? 'red' : member.role === 'moderateur' ? 'warning' : 'neutral'} />
-                    {member.is_suspended ? <Badge label="Suspendu" tone="danger" /> : null}
+                    {member.is_suspended ? <Badge label="Suspendu" tone="warning" /> : null}
                   </View>
                 </Pressable>
                 <View style={styles.actions}>
@@ -308,7 +309,7 @@ export default function AdminScreen() {
                   <Badge label={report.target_type} tone="neutral" />
                   <Badge
                     label={report.status}
-                    tone={report.status === 'ouvert' ? 'danger' : report.status === 'resolu' ? 'success' : 'warning'}
+                    tone={report.status === 'ouvert' ? 'red' : report.status === 'resolu' ? 'success' : 'warning'}
                   />
                   <Text style={styles.meta}>{formatTimeAgo(report.created_at)}</Text>
                 </View>
